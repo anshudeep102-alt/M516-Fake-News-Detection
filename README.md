@@ -92,6 +92,4 @@ Three illustrative tests were completed: real news classification, fake news cla
 
 The dataset is historical and politically concentrated. Publisher-specific vocabulary, topic bias and near-duplicate articles may remain after preprocessing. Independent external validation has not been performed. The system provides preliminary screening indicators, not verified factual judgements. Human review and independent evidence checking remain necessary before moderation decisions are made. Only load trusted Joblib model files.
 
-## Video demonstration
 
-Add the video demonstration URL here before submission.
